@@ -1,6 +1,6 @@
 # ZC-CFCCC-100Hz-EEG-Lowpass-Filter
 100 Hz EEG low-pass filter using ZC-CFCCC-based active R, L and C (LTspice, 0.18 µm CMOS)
-# 100 Hz EEG Low-Pass Filter using ZC-CFCCC
+
 
 B.Tech (ECE) project, Faculty of Technology, University of Delhi (2026–27).
 Guide: Prof. Raj Senani
