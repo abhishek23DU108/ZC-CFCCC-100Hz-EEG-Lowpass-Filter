@@ -1,1 +1,5 @@
-
+*.raw
+*.log
+*.bak
+*.op.raw
+*.net
